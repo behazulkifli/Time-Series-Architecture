@@ -1,0 +1,131 @@
+{
+  "info": {
+    "_postman_id": "10edab1e-f216-4a96-b614-01b1d14501b2",
+    "name": "Exercise 6",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53597697",
+    "_collection_link": "https://go.postman.co/collection/53597697-10edab1e-f216-4a96-b614-01b1d14501b2?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "exercise 2",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \r\n\"sensor_id\": \"ESP32_01\", \r\n\"temperature\": 24.5\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:1880/api/sensor",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "1880",
+          "path": [
+            "api",
+            "sensor"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": " http://localhost:1880/api/telemetry",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"sensor_id\": \"ESP32_01\",\r\n    \"temperature\": 24.5,\r\n    \"humidity\": 60\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:1880/api/telemetry",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "1880",
+          "path": [
+            "api",
+            "telemetry"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:1880/api/sensor",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \r\n\"sensor_id\": \"ESP32_01\", \r\n\"temperature\": 24.5\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:1880/api/sensor",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "1880",
+          "path": [
+            "api",
+            "sensor"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:1880/api/sensor",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \r\n\"sensor_id\": \"ESP32_01\", \r\n\"temperature\": 24.5\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:1880/api/sensor",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "1880",
+          "path": [
+            "api",
+            "sensor"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

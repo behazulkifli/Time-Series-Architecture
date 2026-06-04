@@ -1,0 +1,1556 @@
+[
+    {
+        "id": "f05a814969f9fe5c",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": true,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "6ddaa716c0b3bdfb",
+        "type": "tab",
+        "label": "Flow 2",
+        "disabled": true,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "d6b54d65302e5f10",
+        "type": "tab",
+        "label": "Flow 3",
+        "disabled": true,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "ddf73ce8322a4184",
+        "type": "tab",
+        "label": "Flow 4",
+        "disabled": true,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "ed0110eac62de3f4",
+        "type": "tab",
+        "label": "Flow 5",
+        "disabled": true,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "abd7b99549ca9a0f",
+        "type": "tab",
+        "label": "Flow 6",
+        "disabled": true,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "4c758d8e637e1216",
+        "type": "tab",
+        "label": "Flow 7",
+        "disabled": true,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "29fd9e71bc6adaf8",
+        "type": "tab",
+        "label": "Flow 8",
+        "disabled": true,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "518e485e1dbd3779",
+        "type": "tab",
+        "label": "Flow 9",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "34091537d7d77031",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "host.docker.internal",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "5",
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "d55c08bcef0a82a9",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "host.docker.internal",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "92db0f4fad32c4b7",
+        "type": "mqtt-broker",
+        "name": "localhost:1883",
+        "broker": "",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "bb7037e47c715b19",
+        "type": "mongodb4-client",
+        "name": "MongoDB Docker",
+        "protocol": "mongodb",
+        "hostname": "",
+        "port": "",
+        "dbName": "smart_campus",
+        "appName": "",
+        "authSource": "",
+        "authMechanism": "DEFAULT",
+        "tls": false,
+        "tlsCAFile": "",
+        "tlsCertificateKeyFile": "",
+        "tlsInsecure": false,
+        "connectTimeoutMS": "30000",
+        "socketTimeoutMS": "0",
+        "minPoolSize": "0",
+        "maxPoolSize": "100",
+        "maxIdleTimeMS": "0",
+        "uri": "mongodb://host.docker.internal:27017/smart_campus?directConnection=true",
+        "advanced": "{}",
+        "uriTabActive": "tab-uri-advanced"
+    },
+    {
+        "id": "034fb6121d014af7",
+        "type": "mongodb4-client",
+        "name": "",
+        "protocol": "mongodb",
+        "hostname": "",
+        "port": "",
+        "dbName": "smart_campus",
+        "appName": "",
+        "authSource": "",
+        "authMechanism": "DEFAULT",
+        "tls": false,
+        "tlsCAFile": "",
+        "tlsCertificateKeyFile": "",
+        "tlsInsecure": false,
+        "connectTimeoutMS": "30000",
+        "socketTimeoutMS": "0",
+        "minPoolSize": "0",
+        "maxPoolSize": "100",
+        "maxIdleTimeMS": "0",
+        "uri": "mongodb+srv://b122410405_db_user:Nabihahz0505@cluster0.b31sv7j.mongodb.net/",
+        "advanced": "{}",
+        "uriTabActive": "tab-uri-advanced"
+    },
+    {
+        "id": "f25ce4dcf81077f2",
+        "type": "http in",
+        "z": "f05a814969f9fe5c",
+        "name": "",
+        "url": "/api/sensor/:id",
+        "method": "get",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 170,
+        "y": 80,
+        "wires": [
+            [
+                "9878f78a6ad3297d",
+                "358dd3c3f0f1edad"
+            ]
+        ]
+    },
+    {
+        "id": "9878f78a6ad3297d",
+        "type": "debug",
+        "z": "f05a814969f9fe5c",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 520,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "358dd3c3f0f1edad",
+        "type": "http response",
+        "z": "f05a814969f9fe5c",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 510,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "c6292922f0c866ad",
+        "type": "http in",
+        "z": "6ddaa716c0b3bdfb",
+        "name": "",
+        "url": "/api/telemetry",
+        "method": "get",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 310,
+        "y": 200,
+        "wires": [
+            [
+                "43e1d4b49df97113",
+                "518b3e9a163d3410"
+            ]
+        ]
+    },
+    {
+        "id": "43e1d4b49df97113",
+        "type": "http response",
+        "z": "6ddaa716c0b3bdfb",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 710,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "518b3e9a163d3410",
+        "type": "debug",
+        "z": "6ddaa716c0b3bdfb",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 720,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "3d7baa2720d65316",
+        "type": "http in",
+        "z": "d6b54d65302e5f10",
+        "name": "",
+        "url": "/api/secure-data",
+        "method": "post",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 260,
+        "y": 160,
+        "wires": [
+            [
+                "d521063eeab934e8",
+                "a1821084a8d8786c"
+            ]
+        ]
+    },
+    {
+        "id": "d521063eeab934e8",
+        "type": "http response",
+        "z": "d6b54d65302e5f10",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 650,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "a1821084a8d8786c",
+        "type": "debug",
+        "z": "d6b54d65302e5f10",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 660,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "3071643093305269",
+        "type": "inject",
+        "z": "ddf73ce8322a4184",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": " {\"temperature\": 25.5, \"sensor\": \"ESP32_01\"} ",
+        "payloadType": "json",
+        "x": 190,
+        "y": 140,
+        "wires": [
+            [
+                "466ff019bfdc9d5e"
+            ]
+        ]
+    },
+    {
+        "id": "466ff019bfdc9d5e",
+        "type": "mqtt out",
+        "z": "ddf73ce8322a4184",
+        "name": "",
+        "topic": "campus/lab1/temperature",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "34091537d7d77031",
+        "x": 530,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "591c820d5c96573d",
+        "type": "inject",
+        "z": "ddf73ce8322a4184",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"temperature\": 25.5, \"sensor\": \"ESP32_01\"} ",
+        "payloadType": "json",
+        "x": 190,
+        "y": 300,
+        "wires": [
+            [
+                "618590eceb55c266"
+            ]
+        ]
+    },
+    {
+        "id": "618590eceb55c266",
+        "type": "mqtt out",
+        "z": "ddf73ce8322a4184",
+        "name": "",
+        "topic": "campus/lab1/humidity ",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "34091537d7d77031",
+        "x": 520,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "e9a4a2e742baf615",
+        "type": "mqtt out",
+        "z": "ddf73ce8322a4184",
+        "name": "",
+        "topic": "campus/lab2/temperature",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "34091537d7d77031",
+        "x": 550,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "be9c6e6bb22a0a88",
+        "type": "inject",
+        "z": "ddf73ce8322a4184",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"temperature\": 25.5, \"sensor\": \"ESP32_01\"}",
+        "payloadType": "json",
+        "x": 170,
+        "y": 220,
+        "wires": [
+            [
+                "e9a4a2e742baf615"
+            ]
+        ]
+    },
+    {
+        "id": "e639d9cc8723ddfb",
+        "type": "mqtt in",
+        "z": "ed0110eac62de3f4",
+        "name": "",
+        "topic": "campus/state/door",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "d55c08bcef0a82a9",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 329,
+        "y": 120,
+        "wires": [
+            [
+                "b65c51dd88a182f4"
+            ]
+        ]
+    },
+    {
+        "id": "b65c51dd88a182f4",
+        "type": "debug",
+        "z": "ed0110eac62de3f4",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 680,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "9af963c4122c5f1f",
+        "type": "http in",
+        "z": "abd7b99549ca9a0f",
+        "name": "Telemetry",
+        "url": "/api/sensor",
+        "method": "post",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 220,
+        "y": 140,
+        "wires": [
+            [
+                "472f596f5f5ea6e7",
+                "b8f1c0ab02d5d0f4"
+            ]
+        ]
+    },
+    {
+        "id": "472f596f5f5ea6e7",
+        "type": "http response",
+        "z": "abd7b99549ca9a0f",
+        "name": "Response",
+        "statusCode": "200",
+        "headers": {},
+        "x": 600,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "b8f1c0ab02d5d0f4",
+        "type": "debug",
+        "z": "abd7b99549ca9a0f",
+        "name": "debug 5",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 600,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "101d3b22679d0164",
+        "type": "http in",
+        "z": "4c758d8e637e1216",
+        "name": "",
+        "url": "/api/telemetry",
+        "method": "get",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 210,
+        "y": 380,
+        "wires": [
+            [
+                "dd285a351ced29ca",
+                "85d79d9db9912dca"
+            ]
+        ]
+    },
+    {
+        "id": "c43314934493842c",
+        "type": "http response",
+        "z": "4c758d8e637e1216",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 790,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "3a8028286215d9c7",
+        "type": "http in",
+        "z": "4c758d8e637e1216",
+        "name": "",
+        "url": "/api/sensor",
+        "method": "post",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 220,
+        "y": 220,
+        "wires": [
+            [
+                "6aa7914472a0cdfd",
+                "fc55f2596cb776fa"
+            ]
+        ]
+    },
+    {
+        "id": "6b1c03af46b23fa8",
+        "type": "http response",
+        "z": "4c758d8e637e1216",
+        "name": "",
+        "statusCode": "200",
+        "headers": {},
+        "x": 660,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "6aa7914472a0cdfd",
+        "type": "mongodb4",
+        "z": "4c758d8e637e1216",
+        "clientNode": "bb7037e47c715b19",
+        "mode": "collection",
+        "collection": "sensor_data",
+        "operation": "insertOne",
+        "output": "toArray",
+        "maxTimeMS": "0",
+        "handleDocId": false,
+        "name": "",
+        "x": 460,
+        "y": 220,
+        "wires": [
+            [
+                "6b1c03af46b23fa8"
+            ]
+        ]
+    },
+    {
+        "id": "dd285a351ced29ca",
+        "type": "function",
+        "z": "4c758d8e637e1216",
+        "name": "function 1",
+        "func": "[{}]; \nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 380,
+        "wires": [
+            [
+                "b0a3a26f0022a39b"
+            ]
+        ]
+    },
+    {
+        "id": "b0a3a26f0022a39b",
+        "type": "mongodb4",
+        "z": "4c758d8e637e1216",
+        "clientNode": "bb7037e47c715b19",
+        "mode": "collection",
+        "collection": "sensor_data",
+        "operation": "find",
+        "output": "toArray",
+        "maxTimeMS": "0",
+        "handleDocId": false,
+        "name": "",
+        "x": 590,
+        "y": 380,
+        "wires": [
+            [
+                "c43314934493842c"
+            ]
+        ]
+    },
+    {
+        "id": "fc55f2596cb776fa",
+        "type": "debug",
+        "z": "4c758d8e637e1216",
+        "name": "debug 6",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 440,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "85d79d9db9912dca",
+        "type": "debug",
+        "z": "4c758d8e637e1216",
+        "name": "debug 7",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 440,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "da4ecaaa8a715524",
+        "type": "http in",
+        "z": "4c758d8e637e1216",
+        "name": "",
+        "url": "/api/sensor",
+        "method": "put",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 160,
+        "y": 660,
+        "wires": [
+            [
+                "935f8e6b89cd1859",
+                "9d90e0594626a5e9"
+            ]
+        ]
+    },
+    {
+        "id": "41c5c9bd92ad7305",
+        "type": "http response",
+        "z": "4c758d8e637e1216",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 750,
+        "y": 660,
+        "wires": []
+    },
+    {
+        "id": "935f8e6b89cd1859",
+        "type": "function",
+        "z": "4c758d8e637e1216",
+        "name": "function 2",
+        "func": "msg.payload = [{\"sensor_id\": \"ESP32_01\"},{\"$set\":{\"humidity\":70}}]; \nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 660,
+        "wires": [
+            [
+                "89b6a0a30a4cbee2"
+            ]
+        ]
+    },
+    {
+        "id": "89b6a0a30a4cbee2",
+        "type": "mongodb4",
+        "z": "4c758d8e637e1216",
+        "clientNode": "bb7037e47c715b19",
+        "mode": "collection",
+        "collection": "sensor_data",
+        "operation": "updateOne",
+        "output": "toArray",
+        "maxTimeMS": "0",
+        "handleDocId": false,
+        "name": "",
+        "x": 570,
+        "y": 660,
+        "wires": [
+            [
+                "41c5c9bd92ad7305"
+            ]
+        ]
+    },
+    {
+        "id": "9d90e0594626a5e9",
+        "type": "debug",
+        "z": "4c758d8e637e1216",
+        "name": "debug 8",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 400,
+        "y": 760,
+        "wires": []
+    },
+    {
+        "id": "04dcd49110d23716",
+        "type": "http in",
+        "z": "4c758d8e637e1216",
+        "name": "",
+        "url": "/api/sensor",
+        "method": "delete",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 190,
+        "y": 900,
+        "wires": [
+            [
+                "832351f64fc8807b",
+                "0b12536dd2918faf"
+            ]
+        ]
+    },
+    {
+        "id": "ffa038573c498e4b",
+        "type": "http response",
+        "z": "4c758d8e637e1216",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 770,
+        "y": 900,
+        "wires": []
+    },
+    {
+        "id": "832351f64fc8807b",
+        "type": "function",
+        "z": "4c758d8e637e1216",
+        "name": "function 3",
+        "func": "msg.payload = [{\"sensor_id\": \"ESP32_01\"}]; \nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 900,
+        "wires": [
+            [
+                "e76bdfefb0f2277f"
+            ]
+        ]
+    },
+    {
+        "id": "e76bdfefb0f2277f",
+        "type": "mongodb4",
+        "z": "4c758d8e637e1216",
+        "clientNode": "bb7037e47c715b19",
+        "mode": "collection",
+        "collection": "sensor_data",
+        "operation": "deleteMany",
+        "output": "toArray",
+        "maxTimeMS": "0",
+        "handleDocId": false,
+        "name": "",
+        "x": 590,
+        "y": 900,
+        "wires": [
+            [
+                "ffa038573c498e4b"
+            ]
+        ]
+    },
+    {
+        "id": "0b12536dd2918faf",
+        "type": "debug",
+        "z": "4c758d8e637e1216",
+        "name": "debug 9",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 420,
+        "y": 1000,
+        "wires": []
+    },
+    {
+        "id": "cb2c806c37ad369f",
+        "type": "inject",
+        "z": "29fd9e71bc6adaf8",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"device_id\":\"GATEWAY_01\",\"battery\":85,\"status\":\"active\",\"sensors_attached\":[\"temperature\",\"humidity\",\"soil_moisture\"],\"active_warnings\":[{\"code\":102,\"severity\":\"low\"},{\"code\":505,\"severity\":\"critical\"}],\"transmission_count\":100}",
+        "payloadType": "json",
+        "x": 130,
+        "y": 100,
+        "wires": [
+            [
+                "5d91705c338952c7"
+            ]
+        ]
+    },
+    {
+        "id": "5d91705c338952c7",
+        "type": "mongodb4",
+        "z": "29fd9e71bc6adaf8",
+        "clientNode": "bb7037e47c715b19",
+        "mode": "collection",
+        "collection": "devices",
+        "operation": "insertOne",
+        "output": "toArray",
+        "maxTimeMS": "0",
+        "handleDocId": false,
+        "name": "",
+        "x": 320,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "52b74121940124ce",
+        "type": "inject",
+        "z": "29fd9e71bc6adaf8",
+        "name": "",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 110,
+        "y": 220,
+        "wires": [
+            [
+                "ad4be054b9968cdc"
+            ]
+        ]
+    },
+    {
+        "id": "ad4be054b9968cdc",
+        "type": "function",
+        "z": "29fd9e71bc6adaf8",
+        "name": "$eq, $ne, $gt, $gte, $lt, $lte",
+        "func": "msg.payload = {\n    \"battery\": { \"$gte\": 20, \"$lt\": 90 },\n    \"status\": { \"$ne\": \"maintenance\" }\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 220,
+        "wires": [
+            [
+                "7807e2159ac7da3c"
+            ]
+        ]
+    },
+    {
+        "id": "7807e2159ac7da3c",
+        "type": "mongodb4",
+        "z": "29fd9e71bc6adaf8",
+        "clientNode": "bb7037e47c715b19",
+        "mode": "collection",
+        "collection": "devices",
+        "operation": "find",
+        "output": "toArray",
+        "maxTimeMS": "0",
+        "handleDocId": false,
+        "name": "",
+        "x": 570,
+        "y": 220,
+        "wires": [
+            [
+                "090b7061f87382b0"
+            ]
+        ]
+    },
+    {
+        "id": "090b7061f87382b0",
+        "type": "debug",
+        "z": "29fd9e71bc6adaf8",
+        "name": "debug 10",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 720,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "957f26e2cbdd35b3",
+        "type": "inject",
+        "z": "29fd9e71bc6adaf8",
+        "name": "",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 110,
+        "y": 320,
+        "wires": [
+            [
+                "fd74953e99f1c1fc"
+            ]
+        ]
+    },
+    {
+        "id": "fd74953e99f1c1fc",
+        "type": "function",
+        "z": "29fd9e71bc6adaf8",
+        "name": "$or, $and, $in",
+        "func": "msg.payload = {\n    \"$or\": [\n        { \"battery\": { \"$lte\": 15 } },\n        { \"sensors_attached\": { \"$in\": [\"soil_moisture\", \"co2\"] } }\n    ],\n    \"$and\": [\n        { \"status\": \"active\" }\n    ]\n};\nreturn msg; ",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 320,
+        "wires": [
+            [
+                "ed403ba9653eb1a8"
+            ]
+        ]
+    },
+    {
+        "id": "ed403ba9653eb1a8",
+        "type": "mongodb4",
+        "z": "29fd9e71bc6adaf8",
+        "clientNode": "bb7037e47c715b19",
+        "mode": "collection",
+        "collection": "devices",
+        "operation": "find",
+        "output": "toArray",
+        "maxTimeMS": "0",
+        "handleDocId": false,
+        "name": "",
+        "x": 490,
+        "y": 320,
+        "wires": [
+            [
+                "ae49ca371e925289"
+            ]
+        ]
+    },
+    {
+        "id": "ae49ca371e925289",
+        "type": "debug",
+        "z": "29fd9e71bc6adaf8",
+        "name": "debug 11",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 720,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "57567c9474c99d48",
+        "type": "inject",
+        "z": "29fd9e71bc6adaf8",
+        "name": "",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 110,
+        "y": 440,
+        "wires": [
+            [
+                "f9ce6e1935471fc0"
+            ]
+        ]
+    },
+    {
+        "id": "f9ce6e1935471fc0",
+        "type": "function",
+        "z": "29fd9e71bc6adaf8",
+        "name": "$set, $inc",
+        "func": "var filter = { \"device_id\": \"GATEWAY_01\" };\nvar update = {\n    \"$set\": { \"battery\": 82 },\n    \"$inc\": { \"transmission_count\": 1 }\n};\nmsg.payload = [filter, update];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 440,
+        "wires": [
+            [
+                "667adde1b72dc8e3"
+            ]
+        ]
+    },
+    {
+        "id": "667adde1b72dc8e3",
+        "type": "mongodb4",
+        "z": "29fd9e71bc6adaf8",
+        "clientNode": "bb7037e47c715b19",
+        "mode": "collection",
+        "collection": "devices",
+        "operation": "updateOne",
+        "output": "toArray",
+        "maxTimeMS": "0",
+        "handleDocId": false,
+        "name": "",
+        "x": 510,
+        "y": 440,
+        "wires": [
+            [
+                "36238ae59561eea0"
+            ]
+        ]
+    },
+    {
+        "id": "36238ae59561eea0",
+        "type": "debug",
+        "z": "29fd9e71bc6adaf8",
+        "name": "debug 12",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 720,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "bb8c68932b6ffdbd",
+        "type": "inject",
+        "z": "29fd9e71bc6adaf8",
+        "name": "",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 110,
+        "y": 540,
+        "wires": [
+            [
+                "3b23e3f0cf13161d"
+            ]
+        ]
+    },
+    {
+        "id": "3b23e3f0cf13161d",
+        "type": "function",
+        "z": "29fd9e71bc6adaf8",
+        "name": "$push",
+        "func": "var filter = { \"device_id\": \"GATEWAY_01\" };\nvar update = {\n    \"$push\": { \"sensors_attached\": \"light_level\" },\n    \n    // -1 removes the first item, 1 removes the last item \n};\nmsg.payload = [filter, update];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 290,
+        "y": 540,
+        "wires": [
+            [
+                "0052b69dded589a4"
+            ]
+        ]
+    },
+    {
+        "id": "0052b69dded589a4",
+        "type": "mongodb4",
+        "z": "29fd9e71bc6adaf8",
+        "clientNode": "bb7037e47c715b19",
+        "mode": "collection",
+        "collection": "devices",
+        "operation": "updateOne",
+        "output": "toArray",
+        "maxTimeMS": "0",
+        "handleDocId": false,
+        "name": "",
+        "x": 510,
+        "y": 540,
+        "wires": [
+            [
+                "706ac074b3158671"
+            ]
+        ]
+    },
+    {
+        "id": "706ac074b3158671",
+        "type": "debug",
+        "z": "29fd9e71bc6adaf8",
+        "name": "debug 13",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 720,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "405f666c66729cf7",
+        "type": "inject",
+        "z": "29fd9e71bc6adaf8",
+        "name": "",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 110,
+        "y": 740,
+        "wires": [
+            [
+                "e5d1e9342c5c9bb3"
+            ]
+        ]
+    },
+    {
+        "id": "e5d1e9342c5c9bb3",
+        "type": "function",
+        "z": "29fd9e71bc6adaf8",
+        "name": "$addToSet, $pull",
+        "func": "var filter = { \"device_id\": \"GATEWAY_01\" };\nvar update = {\n    \"$addToSet\": { \"sensors_attached\": \"light_level\" },\n    // Will not duplicate if it already exists \n    \"$pull\": { \"active_warnings\": { \"code\": 102 } }\n    // Removes the specific object from the array \n};\nmsg.payload = [filter, update];\nreturn msg; ",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 330,
+        "y": 740,
+        "wires": [
+            [
+                "d120be4a870f5e34"
+            ]
+        ]
+    },
+    {
+        "id": "d120be4a870f5e34",
+        "type": "mongodb4",
+        "z": "29fd9e71bc6adaf8",
+        "clientNode": "bb7037e47c715b19",
+        "mode": "collection",
+        "collection": "devices",
+        "operation": "updateOne",
+        "output": "toArray",
+        "maxTimeMS": "0",
+        "handleDocId": false,
+        "name": "",
+        "x": 510,
+        "y": 740,
+        "wires": [
+            [
+                "ed0c3265398e546c"
+            ]
+        ]
+    },
+    {
+        "id": "ed0c3265398e546c",
+        "type": "debug",
+        "z": "29fd9e71bc6adaf8",
+        "name": "debug 14",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 720,
+        "y": 740,
+        "wires": []
+    },
+    {
+        "id": "2aca7aceddae3b4a",
+        "type": "inject",
+        "z": "29fd9e71bc6adaf8",
+        "name": "",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 110,
+        "y": 840,
+        "wires": [
+            [
+                "4d2bad2ee416681c"
+            ]
+        ]
+    },
+    {
+        "id": "4d2bad2ee416681c",
+        "type": "function",
+        "z": "29fd9e71bc6adaf8",
+        "name": "$elemMatch",
+        "func": "msg.payload = {\n    \"active_warnings\": {\n        \"$elemMatch\": {\n            \"code\": { \"$gt\": 500 },\n            \"severity\": \"critical\"\n        }\n    }\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 840,
+        "wires": [
+            [
+                "9039eaa43a148652"
+            ]
+        ]
+    },
+    {
+        "id": "9039eaa43a148652",
+        "type": "mongodb4",
+        "z": "29fd9e71bc6adaf8",
+        "clientNode": "bb7037e47c715b19",
+        "mode": "collection",
+        "collection": "devices",
+        "operation": "find",
+        "output": "toArray",
+        "maxTimeMS": "0",
+        "handleDocId": false,
+        "name": "",
+        "x": 490,
+        "y": 840,
+        "wires": [
+            [
+                "6f41a348425abdeb"
+            ]
+        ]
+    },
+    {
+        "id": "6f41a348425abdeb",
+        "type": "debug",
+        "z": "29fd9e71bc6adaf8",
+        "name": "debug 15",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 720,
+        "y": 840,
+        "wires": []
+    },
+    {
+        "id": "03d8d08f97c003ab",
+        "type": "inject",
+        "z": "29fd9e71bc6adaf8",
+        "name": "",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 110,
+        "y": 640,
+        "wires": [
+            [
+                "2b5074b805cba1a3"
+            ]
+        ]
+    },
+    {
+        "id": "2b5074b805cba1a3",
+        "type": "function",
+        "z": "29fd9e71bc6adaf8",
+        "name": "$pop",
+        "func": "var filter = { \"device_id\": \"GATEWAY_01\" };\nvar update = {\n   \n    \"$pop\": { \"sensors_attached\": -1 }\n    // -1 removes the first item, 1 removes the last item \n};\nmsg.payload = [filter, update];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 290,
+        "y": 640,
+        "wires": [
+            [
+                "df890f614adfef0f"
+            ]
+        ]
+    },
+    {
+        "id": "df890f614adfef0f",
+        "type": "mongodb4",
+        "z": "29fd9e71bc6adaf8",
+        "clientNode": "bb7037e47c715b19",
+        "mode": "collection",
+        "collection": "devices",
+        "operation": "updateOne",
+        "output": "toArray",
+        "maxTimeMS": "0",
+        "handleDocId": false,
+        "name": "",
+        "x": 510,
+        "y": 640,
+        "wires": [
+            [
+                "63fa7c19da15ae17"
+            ]
+        ]
+    },
+    {
+        "id": "63fa7c19da15ae17",
+        "type": "debug",
+        "z": "29fd9e71bc6adaf8",
+        "name": "debug 16",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 720,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "c044d946f8b075c2",
+        "type": "mqtt in",
+        "z": "518e485e1dbd3779",
+        "name": "",
+        "topic": " campus/zone1/environment",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "34091537d7d77031",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 200,
+        "y": 100,
+        "wires": [
+            [
+                "2146638cf2b8b2e1",
+                "64e2aa9d062b068e"
+            ]
+        ]
+    },
+    {
+        "id": "2146638cf2b8b2e1",
+        "type": "function",
+        "z": "518e485e1dbd3779",
+        "name": "parse mqtt",
+        "func": "// 1. Capture the raw MQTT telemetry\nvar raw_data =msg.payload;\n\n// 2. Construct the Time-Series compliant object\nvar ts_document = {\n    \"timestamp\": new Date(),\n    \"sensor_id\": raw_data.sensor_id,\n    \"temperature\": raw_data.teperature,\n    \"humidity\": raw_data.humidity\n};\n// 3. Pass the formatted document forward\nmsg.payload = ts_document;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 100,
+        "wires": [
+            [
+                "7e2d0ddcb17b66a7",
+                "5626b40c42a0ffbe"
+            ]
+        ]
+    },
+    {
+        "id": "7e2d0ddcb17b66a7",
+        "type": "mongodb4",
+        "z": "518e485e1dbd3779",
+        "clientNode": "034fb6121d014af7",
+        "mode": "collection",
+        "collection": "environment_telemetry",
+        "operation": "insertOne",
+        "output": "toArray",
+        "maxTimeMS": "0",
+        "handleDocId": false,
+        "name": "",
+        "x": 640,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "64e2aa9d062b068e",
+        "type": "debug",
+        "z": "518e485e1dbd3779",
+        "name": "debug 17",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 360,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "5626b40c42a0ffbe",
+        "type": "debug",
+        "z": "518e485e1dbd3779",
+        "name": "debug 18",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 640,
+        "y": 220,
+        "wires": []
+    }
+]
